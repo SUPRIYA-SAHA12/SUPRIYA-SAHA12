@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       
+    </style>
+</head>
+<body>
+    <h1>this is a web-page</h1>
+
+
+       <div onmouseover="this.style.backgroundColor='red'" >myDiv</div>
+       <div onmouseleave="this.style.backgroundColor='green'" >myDiv</div>
+
+    <script>
+        let obj={
+            Message:'good job',
+            status:'complete',
+            rating:{
+                stars:4.5,
+                noOfReviews:453,},
+            
+        };
+        // localStorage.setItem('Message','hii riya');
+        // localStorage.setItem('status','fully complete');
+        console.log(localStorage.getItem('Message'))
+        localStorage.setItem('obj',JSON.stringify(obj));
+        let obj2=JSON.parse(localStorage.getItem('obj'));
+        console.log(obj2);
+        for(let i=1;5>=i;i++){
+    console.log("i-"+i*i+"\n");
+    if(i==5){
+        continue;
+    }
+}
+
+        
+    </script>
+   
+
+   
+</body>
+</html>

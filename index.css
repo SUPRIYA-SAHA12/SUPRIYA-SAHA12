@@ -1,0 +1,108 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: consolas;
+}
+body{ display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #17404f;
+    overflow: hidden;
+    color:#12e312;
+}
+.shadow{
+    position: absolute;
+    top: 0;
+    left: -50px;
+    width: calc(100% + 50px);
+    height: 300px;
+    
+    background: linear-gradient(180deg,rgba(71, 87, 91, 0.1), 
+    transparent,transparent);
+    transform-origin:top ;
+     transform: skew(45deg);  
+     pointer-events: none;
+
+}
+.shadow::before{
+       content: '';  
+    position: absolute;
+    width:50px;
+    height:50px;
+    background:  #143e4e;
+    z-index: 5;
+}
+.searchbox::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 10px;
+    height: 100%;
+    background: linear-gradient(#023533,#035f62,#079b6f);
+   
+    z-index: 1;
+    filter: blur(1px);
+}
+.searchbox::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    right: -1px;
+    width: 10px;
+    height: 100%;
+    background:linear-gradient(#022d2a,#035457,#079b6f);
+    z-index: 1;
+    filter: blur(1px);
+
+}
+
+.searchbox{
+    position: relative;
+    width: 65px;
+    height: 50px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.7s;
+}
+.searchbox:hover{
+    width:400px;
+}
+.searchbox input{
+    position: relative;
+    width: 100%;
+    border: none;
+    height: 100%;
+    padding: 10px 25px;
+     outline: none;
+    color: #236509;
+    font-size: 1.1em;
+    
+    background: linear-gradient(#034b48,#068d92,#079b6f);
+    box-shadow: 5px 5px 5px rgba(0,0,0,0.1),
+    15px 15px 15px rgba(0,0,0,0.1),
+    20px 20px 15px rgba(0,0,0,0.1),
+    30px 30px 15px rgba(0,0,0,0.1),
+    inset 1px 1px 2px #fff;
+    }
+    .searchbox input::placeholder{
+        color:transparent;
+
+    }
+    .searchbox:hover input::placeholder{
+        color:#709eb0;
+    }
+   ion-icon{
+        position: absolute;
+        right: 20px;
+        color:#230305 ;
+        font-size: 1.5em;
+        cursor:pointer;
+
+    }
+    
+            

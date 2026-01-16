@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* background-color: aquamarine; */
+}nav a{
+    text-decoration: none;
+    }
+
+
+
+header{
+    background-color: rgb(218, 225, 231);
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+
+}
+
+#image{
+     
+     
+     
+      border-style: groove;
+      border-color: black;
+      height: 200px;
+      display: flex;
+      text-align: center;
+      background-image: url("download\ \(1\).jpeg");
+      background-size:cover;
+      color: alicebluess;
+      
+      flex-direction: column;
+
+}
+#s1{
+    width: 500px;
+    height: 200px;
+    background-image: url("WhatsApp\ Image\ 2024-10-18\ at\ 21.43.49_a5708205.jpg");
+    border-color: black;
+    border-style: groove;
+    background-size:cover;
+    /* transition-property: all;
+    transition-duration: 2s;
+    transition-timing-function: ease-in-out; */
+    transition-delay:1s;
+    transition: width 2s, height 4s;
+    -webkit-transition: ease-in-out;;
+
+}
+#s1:hover{
+    width: 1000px;
+    height: 300px;
+    image-orientation: from-image;
+    
+    
+}
+
+.box{
+    height: 75px;
+    width: 75px;
+    border-style:groove;
+    border-color: burlywood;
+}
+#box-container{
+    border-style: groove;
+    border-color: black;
+    display:flex;
+    justify-content: space-around;
+    height: 80px;
+    width: 350px;
+}
+#box3{
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+#div1{
+     height: 50px;
+     width: 50px;
+     background-color: green;
+}
+@media screen and (min-width:400px)  {
+            #div1{
+        
+                    background-color: rgb(18, 33, 189);
+   }
+     
+}
+@media screen and (min-width:300px) and (max-width:400px) {
+    #div1{
+
+            background-color: rgb(162, 17, 65);
+}
+
+}
+#btn{
+    width:150px;
+    height: 30px;
+   
+    border-color: rgb(20, 131, 228);
+    border-style: groove;
+    border-radius: 10%;
+    margin-left: 10px;
+    text-align: center;
+}
+#btn:hover{
+    height: 30px;
+    width: 150px;
+    background-color: aqua;
+    border-color: blue;
+}
+#btn:active{
+    background-color: crimson;
+}

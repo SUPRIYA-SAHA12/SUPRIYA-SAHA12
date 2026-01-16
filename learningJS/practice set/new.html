@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>practice Exercise</title>
+</head>
+<body>
+<h3 id="greeting"></h3>
+<script>
+    function wishing(personName){
+     let date=new Date();
+         console.log(date);
+    let heading=document.querySelector('#greeting');
+     let hours=date.getHours();
+     console.log(hours);
+     if (hours>5 && 12>hours){
+        console.log(`good morning ${personName}`);
+     }
+     else if (hours>12 && 18>hours){
+        console.log(`good afternoon ${personName}`);
+     }else{
+        console.log(`good morning ${personName}`);
+     }
+    }
+ wishing('Riya');
+
+</script>
+    
+</body>
+</html>

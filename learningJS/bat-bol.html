@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bat-ball game</title>
+    <link rel="stylesheet" href="bat-bol.css">
+    <style>
+         body{
+            background-image: url('play.jpg');
+            background-size:cover;
+           
+         }
+         #container{
+             justify-content: center;
+         }
+         #Batop{
+            width: 100px;
+            height: 100px;
+            margin-top: 80px;
+            background-image: url('bat.jpg');
+            background-size: cover;
+
+         }
+         #Ballop{
+            width: 100px;
+            height: 100px;
+            margin-top: 80px;
+            background-image: url('ball.jpg');
+            background-size: cover;
+            border-style: solid;
+         }
+         #stumpop{
+            width: 100px;
+            height: 100px;
+            background-image: url('stump.jpg');
+            background-size: cover;
+            
+         }
+         .play{
+            border-radius: 50%;
+            color: blue;
+            
+            
+         }
+         #Batop:hover{
+            border-radius: 40px;
+            border-color: blueviolet;
+            width: 200px;
+            height: 200px;
+            
+            
+         }
+
+         
+    </style>
+
+</head>
+<body>
+      <div id="container"  style=" text-align: center; height:800px;">
+     <h1>Bat Ball Stump Game</h1>
+     <button class="play"     id="Batop" onclick="
+          randomnumber=Math.random() *3;
+         let computerchoice;
+
+         if( randomnumber>0 &&  randomnumber<=1){
+            computerchoice='Bat';
+         } 
+         else if ( randomnumber>1 &&  randomnumber<=2){
+            computerchoice='Ball';
+         }
+         else{
+            computerchoice='Stump';
+         }
+         let resultMsg;
+        if(computerchoice ==='Bat'){
+            
+            resultMsg='draw Match🥲';
+         }
+         else if(computerchoice ==='Ball'){
+            resultMsg='you win😁';
+         }
+         else{
+            resultMsg='compputer win😒';
+         }
+         alert(`your choice is Bat and computer choice is ${computerchoice} and Result is ${resultMsg}`)
+         "><h1>BAT</h1></button>
+     <button id="Ballop" class="play" onclick="
+          randomnumber=Math.random() *3;
+         let computerchoice1;
+
+         if( randomnumber>0 &&  randomnumber<=1){
+            computerchoice1='Bat';
+         } 
+         else if ( randomnumber>1 &&  randomnumber<=2){
+            computerchoice1='Ball';
+         }
+         else{
+            computerchoice1='Stump';
+         }
+         let resultMsg1;
+        if(computerchoice1 ==='Ball'){
+            
+            resultMsg1='draw Match🥲';
+         }
+         else if(computerchoice1 ==='Bat'){
+            resultMsg1='compputer win😒';
+         }
+         else{
+            resultMsg1='you win😁';
+         }
+         
+         alert(`your choice is Ball and computer choice is ${computerchoice1} and Result is ${resultMsg1}`)"><h1>BALL</h1></button>
+     <button id="stumpop" class="play"  onclick="
+     randomnumber=Math.random() *3;
+    let computerchoice2;
+
+    if( randomnumber>0 &&  randomnumber<=1){
+       computerchoice2='Bat';
+    } 
+    else if ( randomnumber>1 &&  randomnumber<=2){
+       computerchoice2='Ball';
+    }
+    else{
+       computerchoice2='Stump';
+    }
+    let resultMsg2;
+   if(computerchoice2 ==='stump'){
+       
+       resultMsg2='draw Match🥲';
+    }
+    else if(computerchoice2 ==='Ball'){
+       resultMsg2='compputer win😒';
+    }
+    else{
+       resultMsg2='you win😁';
+    }
+    alert(`your choice is Stump and computer choice is ${computerchoice2} and Result is ${resultMsg2}`)"
+     ><h1>STUMP</h1></button>
+
+     <p>press any button for play this game and enjoy it</p>
+
+</div>
+     
+    
+</body>
+</html>

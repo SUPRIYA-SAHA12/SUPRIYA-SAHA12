@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="add_bag" style="background-color: rgb(115, 208, 105); padding: 0 20px 0 20px; border-style: none;height: 30px; border-radius: 10px ;height: 30px; " onclick="cartQuantity=cartQuantity+1;
+    document.querySelector('#cart-summary').innerText='Your Bag has '+cartQuantity+' items';">Add to Bag</button>
+    <button id="Wishlist" style="background-color: aquamarine; border-radius: 10px; height: 30px; width: 200px;" onclick="cartQuantity=cartQuantity*2;
+    document.querySelector('#cart-summary').innerText='Your Bag has '+cartQuantity+' items';">MOVE TO WISHLIST</button>
+    <button id="many_items" style="background-color: rgb(115, 208, 105); padding: 0 20px 0 20px; border-style: none;height: 30px; border-radius: 10px ;">Add 1+1 sale item</button>
+    <h1 id="cart-summary"></h1>
+   <script src="js.js"></script>
+    
+
+
+    
+</body>
+</html>
